@@ -1,0 +1,14 @@
+{
+  "name": "biome-plugin-es-next-tests",
+  "version": "0.1.0",
+  "private": true,
+  "description": "a biome plugin for sane unit tests",
+  "type": "module",
+  "exports": { "biome": "./biome-manifest.json" },
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test --test-timeout=5000 \"**/*.test.js\""
+  },
+  "peerDependencies": { "@biomejs/biome": "~2.6.10" },
+  "devDependencies": { "@biomejs/biome": "~2.6.10" }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/manifest_schema.json",
+  "version": 1,
+  "plugins": {
+    "rules": [{
+      "noProcessExit": "./src/rules/noProcessExit.js",
+      "noUnhandledRejectionHandler": "./src/rules/noUnhandledRejectionHandler.js",
+      "useContextAssert": "./src/rules/useContextAssert.js",
+      "noContextPassing": "./src/rules/noContextPassing.js",
+      "useTodoReason": "./src/rules/useTodoReason.js"
+    }],
+    "presets": {
+      "recommended": [
+        "noProcessExit",
+        "noUnhandledRejectionHandler",
+        "useContextAssert",
+        "noContextPassing",
+        "useTodoReason"
+      ]
+    }
+  }
+}
